@@ -25,3 +25,15 @@ school-management-system/
 ├── Screenshots/      # Application interface screenshots
 ├── .gitignore        # Ignored files and folders (.env, node_modules)
 └── README.md         # Project documentation
+
+
+## Screenshots
+
+![Screenshot 1](Screenshots/Screenshot%202026-12-17%20202720.png)
+![Screenshot 2](Screenshots/Screenshot%202026-12-17%20202817.png)
+![Screenshot 3](Screenshots/Screenshot%202026-12-17%20202902.png)
+![Screenshot 4](Screenshots/Screenshot%202026-12-17%20203000.png)
+![Screenshot 5](Screenshots/Screenshot%202026-12-17%20203043.png)
+![Screenshot 6](Screenshots/Screenshot%202026-12-17%20203126.png)
+![Screenshot 7](Screenshots/Screenshot%202026-12-17%20203245.png)
+![Screenshot 8](Screenshots/Screenshot%202026-12-17%20203338.png)
